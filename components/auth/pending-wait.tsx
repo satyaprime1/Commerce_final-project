@@ -64,7 +64,7 @@ export function PendingWait({ supportContact }: PendingWaitProps): JSX.Element {
       <span className="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full bg-[var(--amber-soft)] text-[var(--amber)]">
         <Clock size={20} aria-hidden="true" />
       </span>
-      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">Hexo Elite AI</p>
+      <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">Hexo Elite Commerce</p>
       <h1 className="mt-2 text-xl font-semibold text-[var(--text-0)]">Account Pending Approval</h1>
       <p className="mt-2.5 text-sm leading-6 text-[var(--text-2)]">
         The store owner will review and activate your account. You will receive access automatically once approved.
