@@ -1,16 +1,16 @@
-# AfterBuy
+# Hexo Elite Commerce
 
 **The Telegram store that remembers every buyer.**
 
-AfterBuy is a multi-tenant platform for selling digital products through Telegram bots. A platform owner curates a catalogue, resellers connect their own bots and sell it on, and every buyer is remembered: what they bought, what they asked, what put them off. Remy, the built-in assistant, uses that memory (Buyer Memory) so the next reply starts where the last one ended.
+Hexo Elite Commerce is a multi-tenant platform for selling digital products through Telegram bots. A platform owner curates a catalogue, resellers connect their own bots and sell it on, and every buyer is remembered: what they bought, what they asked, what put them off. Remy, the built-in assistant, uses that memory (Buyer Memory) so the next reply starts where the last one ended.
 
-Production URL placeholder: `https://afterbuy.vercel.app`
+Production URL placeholder: `https://YOUR-HEXO-ELITE-COMMERCE-URL`
 
 ---
 
 ## Who it is for
 
-| Role | What they do in AfterBuy |
+| Role | What they do in Hexo Elite Commerce |
 | --- | --- |
 | **Platform owner** | Runs the catalogue, invites resellers, tops up wallets with tokens, connects suppliers, watches payments and bot health. |
 | **Reseller** | Connects a Telegram bot in minutes, sets their own prices, and sees orders, buyers and wallet balance. |
@@ -102,8 +102,8 @@ More detail is in [ARCHITECTURE.md](./ARCHITECTURE.md).
 
 ```bash
 # 1. Clone and install (.npmrc already sets legacy-peer-deps for grammY)
-git clone https://github.com/Kush-u/AfterBuy.git
-cd AfterBuy
+git clone https://github.com/Kush-u/Hexo Elite Commerce.git
+cd Hexo Elite Commerce
 npm install
 
 # 2. Configure the environment
