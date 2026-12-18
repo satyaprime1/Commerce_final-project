@@ -128,7 +128,7 @@ export default function OwnerResellersPage(): JSX.Element {
 
   return (
     <div className="space-y-6">
-      <DocumentTitle title="Stores & Resellers — Hexo Elite AI" />
+      <DocumentTitle title="Stores & Resellers — Hexo Elite Commerce" />
       <PageHeader
         title="Stores & Resellers"
         description="Manage reseller storefronts, tenant isolation, approvals, and store performance"
