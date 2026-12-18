@@ -247,14 +247,14 @@ export function Sidebar({
           >
             <Image
               src="/logo.png"
-              alt="Hexo Elite AI"
+              alt="Hexo Elite Commerce"
               width={28}
               height={28}
               className="h-7 w-7 shrink-0 rounded-[var(--r-md)] object-cover shadow-sm"
             />
             {collapsed ? null : (
               <span className="truncate text-sm font-semibold tracking-tight text-[var(--text-0)]">
-                Hexo Elite AI
+                Hexo Elite Commerce
               </span>
             )}
           </Link>
