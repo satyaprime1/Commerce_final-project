@@ -239,7 +239,7 @@ export function MemoryBottom(): JSX.Element {
           <div>
             <Link href="#hero" className="mem-logo">
               <Image src="/logo.png" alt="" aria-hidden="true" width={32} height={32} className="h-8 w-8 rounded-lg object-contain" />
-              <span className="mem-word">Hexo Elite AI</span>
+              <span className="mem-word">Hexo Elite Commerce</span>
             </Link>
             <p>Commerce intelligence with a memory that stays in its bank.</p>
           </div>
@@ -261,7 +261,7 @@ export function MemoryBottom(): JSX.Element {
             </button>
           </div>
         </div>
-        <p className="copy">© {new Date().getFullYear()} Hexo Elite AI</p>
+        <p className="copy">© {new Date().getFullYear()} Hexo Elite Commerce</p>
       </footer>
     </>
   );
