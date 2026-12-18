@@ -144,7 +144,7 @@ export default function OwnerWalletsPage(): JSX.Element {
 
   return (
     <div className="space-y-6">
-      <DocumentTitle title="Wallets — Hexo Elite AI" />
+      <DocumentTitle title="Wallets — Hexo Elite Commerce" />
       <PageHeader
         title="Wallets & Ledgers"
         description="Owner store balance and prepaid reseller wholesale accounts"
