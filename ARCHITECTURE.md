@@ -1,6 +1,6 @@
-# AfterBuy Architecture
+# Hexo Elite Commerce Architecture
 
-Technical reference for AfterBuy, the Telegram store that remembers every buyer.
+Technical reference for Hexo Elite Commerce, the Telegram store that remembers every buyer.
 See also: [README.md](./README.md), [docs/master-plan.md](./docs/master-plan.md), [docs/decisions.md](./docs/decisions.md).
 
 ## Goals
