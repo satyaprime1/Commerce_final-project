@@ -82,7 +82,7 @@ export function TopBar({ displayName, role, avatarUrl = null, onMenuClick }: Top
   const home = role === 'owner' ? ROUTES.owner.home : ROUTES.reseller.home;
 
   const crumbs: BreadcrumbItem[] = [
-    { label: 'Hexo Elite AI', href: home },
+    { label: 'Hexo Elite Commerce', href: home },
     meta.sectionHref ? { label: meta.section, href: meta.sectionHref } : { label: meta.section },
     { label: meta.title },
   ];
