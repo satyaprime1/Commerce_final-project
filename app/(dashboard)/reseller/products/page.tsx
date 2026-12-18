@@ -269,7 +269,7 @@ export default function ResellerProductsPage(): JSX.Element {
 
   return (
     <div className="space-y-5">
-      <DocumentTitle title="Products & Pricing — Hexo Elite AI" />
+      <DocumentTitle title="Products & Pricing — Hexo Elite Commerce" />
       <PageHeader
         title="Products & Pricing"
         description="Published owner products appear automatically. Set your retail margin and publish to your Telegram bot."
