@@ -1,6 +1,6 @@
 # Architecture
 
-High-level Phase 0 / target runtime for AfterBuy.
+High-level Phase 0 / target runtime for Hexo Elite Commerce.
 
 ```
                          +------------------+
