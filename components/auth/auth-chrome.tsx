@@ -39,7 +39,7 @@ export function AuthLeftPanel({ children }: AuthLeftPanelProps): JSX.Element {
       <div className="relative z-10 flex w-full max-w-lg flex-col items-center text-center">
         <AnimatedCrown size={76} float={false} />
         <p className="auth-wordmark mt-3 text-xs font-semibold uppercase tracking-[0.26em]">
-          HEXO ELITE AI
+          HEXO ELITE COMMERCE
         </p>
         {children}
       </div>
