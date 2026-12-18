@@ -53,9 +53,9 @@ export function LandingNav(): JSX.Element {
 
   return (
     <header className={`nav ${scrolled ? 'is-scrolled' : ''}`}>
-      <Link href={ROUTES.home} className="wordmark" aria-label="Hexo Elite AI home">
+      <Link href={ROUTES.home} className="wordmark" aria-label="Hexo Elite Commerce home">
         <span className="mark" aria-hidden="true" />
-        Hexo Elite AI
+        Hexo Elite Commerce
       </Link>
       <nav className="nav-links" aria-label="Primary">
         {LINKS.map((link) => (
