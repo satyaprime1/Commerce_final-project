@@ -39,9 +39,9 @@ export function MemoryNav(): JSX.Element {
 
   return (
     <header className={scrolled ? 'mem-nav is-scrolled' : 'mem-nav'}>
-      <Link href="#hero" className="mem-logo" aria-label="Hexo Elite AI">
-        <Image src="/logo.png" alt="Hexo Elite AI" width={32} height={32} className="h-8 w-8 rounded-lg object-contain" />
-        <span className="mem-word">Hexo Elite AI</span>
+      <Link href="#hero" className="mem-logo" aria-label="Hexo Elite Commerce">
+        <Image src="/logo.png" alt="Hexo Elite Commerce" width={32} height={32} className="h-8 w-8 rounded-lg object-contain" />
+        <span className="mem-word">Hexo Elite Commerce</span>
       </Link>
 
       <nav className="mem-links" aria-label="Primary">
