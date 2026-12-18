@@ -1,7 +1,7 @@
 /**
  * @file next.config.mjs
  *
- * Next.js 14 configuration for Hexo Elite AI.
+ * Next.js 14 configuration for Hexo Elite Commerce.
  *
  * Next.js 14 does not load TypeScript config files. This module is the
  * supported equivalent of the requested next.config.ts.
