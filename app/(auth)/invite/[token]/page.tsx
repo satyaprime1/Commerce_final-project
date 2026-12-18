@@ -112,9 +112,9 @@ export default function InvitePage({ params }: InvitePageProps): JSX.Element {
             height={28}
             className="h-7 w-7 rounded-[var(--r-md)] object-cover"
           />
-          <p className="text-lg font-semibold">Hexo Elite AI</p>
+          <p className="text-lg font-semibold">Hexo Elite Commerce</p>
         </div>
-        <h1 className="mt-2 text-base font-semibold">You&apos;ve been invited to Hexo Elite AI</h1>
+        <h1 className="mt-2 text-base font-semibold">You&apos;ve been invited to Hexo Elite Commerce</h1>
         {state.kind === 'loading' ? <p className="mt-4 text-sm text-[var(--text-2)]">Checking invite…</p> : null}
         {state.kind === 'invalid' ? (
           <div className="mt-4 rounded-[var(--r-md)] border border-[var(--red)]/20 bg-[var(--red-soft)] px-4 py-3 text-sm text-[var(--red)]">
