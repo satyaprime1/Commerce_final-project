@@ -107,7 +107,7 @@ export function Hero(): JSX.Element {
             </span>
           </h1>
           <p className="lede hero-fade">
-            Connect your bot. Add products. Start selling. Hexo Elite AI handles everything else.
+            Connect your bot. Add products. Start selling. Hexo Elite Commerce handles everything else.
           </p>
           <div className="hero-actions hero-fade">
             <MagneticButton href={ROUTES.login}>Start Selling →</MagneticButton>
