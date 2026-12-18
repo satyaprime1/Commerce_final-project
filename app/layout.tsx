@@ -1,7 +1,7 @@
 /**
  * @file app/layout.tsx
  *
- * Root App Router layout for Hexo Elite AI.
+ * Root App Router layout for Hexo Elite Commerce.
  *
  * Wraps every route with Inter, JetBrains Mono, light-first theme bootstrap,
  * and design-token styles.
@@ -20,10 +20,10 @@ const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mon
 
 export const metadata: Metadata = {
   title: {
-    default: 'Hexo Elite AI',
-    template: '%s — Hexo Elite AI',
+    default: 'Hexo Elite Commerce',
+    template: '%s — Hexo Elite Commerce',
   },
-  description: 'Hexo Elite AI — AI-powered commerce platform with persistent customer memory.',
+  description: 'Hexo Elite Commerce — AI-powered commerce platform with persistent customer memory.',
   icons: {
     icon: '/favicon.png',
     shortcut: '/favicon.png',
