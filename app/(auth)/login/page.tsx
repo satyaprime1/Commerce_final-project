@@ -256,7 +256,7 @@ function LoginForm(): JSX.Element {
   return (
     <div className="flex w-full flex-col items-center">
       <AnimatedCrown size={36} float={false} />
-      <h1 className="mt-3 text-xl font-semibold text-foreground">Hexo Elite AI</h1>
+      <h1 className="mt-3 text-xl font-semibold text-foreground">Hexo Elite Commerce</h1>
 
       <div className="auth-tabs mt-4 flex w-full rounded-[var(--r-md)] border border-[var(--border)] p-1" role="tablist" aria-label="Account">
         <button
