@@ -258,7 +258,7 @@ export default function OwnerProductsPage(): JSX.Element {
 
   return (
     <div className="space-y-5">
-      <DocumentTitle title="Products — Hexo Elite AI" />
+      <DocumentTitle title="Products — Hexo Elite Commerce" />
       <PageHeader
         title="Product Catalog"
         description="Manage digital goods, wholesale pricing, inventory, and delivery channels"
