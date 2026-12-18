@@ -71,7 +71,7 @@ export async function resolveBotContext(
   const tenant = tenantId ? await getTenantSettings(supabase, tenantId) : null;
   const payments = await resolveOrderPayments(supabase, tenantId);
 
-  const storeName = tenant?.storeName?.trim() || platform.platformName || 'Hexo Elite AI';
+  const storeName = tenant?.storeName?.trim() || platform.platformName || 'Hexo Elite Commerce';
 
   return {
     isOwnerBot: tenantId === null,
