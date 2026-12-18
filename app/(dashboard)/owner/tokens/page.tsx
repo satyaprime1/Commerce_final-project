@@ -195,7 +195,7 @@ export default function OwnerTokensPage(): JSX.Element {
 
   return (
     <div className="space-y-6">
-      <DocumentTitle title="Deposit Tokens — Hexo Elite AI" />
+      <DocumentTitle title="Deposit Tokens — Hexo Elite Commerce" />
       <PageHeader
         title="Deposit Tokens"
         description="Generate single-use 12-digit top-up codes to credit reseller wholesale wallets"
