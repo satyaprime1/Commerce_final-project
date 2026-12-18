@@ -55,7 +55,7 @@ export default function ApiDocsPage(): JSX.Element {
     <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-1)]">
       <div className="mx-auto max-w-4xl space-y-10 px-6 py-12">
         <header>
-          <p className="text-sm text-[var(--accent-soft)]">Hexo Elite AI</p>
+          <p className="text-sm text-[var(--accent-soft)]">Hexo Elite Commerce</p>
           <h1 className="mt-2 text-3xl font-semibold">Public API v1</h1>
           <p className="mt-2 text-[var(--text-2)]">
             Versioned, key-authenticated REST API for reseller integrations. Breaking changes go to{' '}
