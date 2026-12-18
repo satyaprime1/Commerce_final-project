@@ -12,10 +12,10 @@ import { LandingShell } from '@/components/landing/LandingShell';
 import './landing.css';
 
 export const metadata: Metadata = {
-  // Absolute so the root `%s — Hexo Elite AI` template is not appended a second time.
-  title: { absolute: 'Hexo Elite AI — The Telegram store that remembers every buyer' },
+  // Absolute so the root `%s — Hexo Elite Commerce` template is not appended a second time.
+  title: { absolute: 'Hexo Elite Commerce — The Telegram store that remembers every buyer' },
   description:
-    'Hexo Elite AI gives every Telegram store a Buyer Memory: who bought what, when they come back, and what to say next.',
+    'Hexo Elite Commerce gives every Telegram store a Buyer Memory: who bought what, when they come back, and what to say next.',
 };
 
 type LandingLayoutProps = {
