@@ -203,7 +203,7 @@ export default function ResellerDashboardPage(): JSX.Element {
 
   return (
     <div className="space-y-6">
-      <DocumentTitle title="Overview — Hexo Elite AI" />
+      <DocumentTitle title="Overview — Hexo Elite Commerce" />
       <DashboardHero
         subtitle="Store performance, orders, wallet balance, and buyer memory insights"
         actions={
